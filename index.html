@@ -8,8 +8,6 @@
     <meta property="og:title" content="Joyorgenie — Bring us what you want to make real" />
     <meta property="og:description" content="An outcome operating environment for long-running, verifiable missions." />
     <meta property="og:type" content="website" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <title>Joyorgenie — From intention to reality</title>
   </head>
   <body style="margin:0"><div class="joy-site"><style>
@@ -32,417 +30,145 @@
   --shadow-surface: 0 21px 55px oklch(0% 0 0 / .34);
   --glow-pink: 0 0 55px oklch(67% .29 350 / .25);
 }
-@import url(&#x27;https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap&#x27;);
-
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-.joy-site{
-  background:var(--joy-void);
-  color:var(--joy-text);
-  font-family:&quot;IBM Plex Sans&quot;,ui-sans-serif,system-ui,sans-serif;
-  min-height:100vh;
-  overflow-x:hidden;
-}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+.joy-site{background:var(--joy-void);color:var(--joy-text);font-family:Inter,ui-sans-serif,system-ui,sans-serif;min-height:100vh;overflow:hidden}
 .joy-site a{color:inherit;text-decoration:none}
 .skip{position:absolute;left:13px;top:-55px;background:var(--joy-pink);padding:13px;z-index:20}
 .skip:focus{top:13px}
-
-header{
-  height:89px;
-  display:grid;
-  grid-template-columns:1fr auto 1fr;
-  align-items:center;
-  padding:0 clamp(21px,5vw,89px);
-  border-bottom:1px solid var(--joy-line);
-  position:relative;
-  z-index:4;
-}
+header{height:89px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 clamp(21px,5vw,89px);border-bottom:1px solid var(--joy-line);position:relative;z-index:4}
 .brand{display:flex;align-items:center;gap:13px;width:max-content}
-.brand b{font-size:18px;letter-spacing:-.04em;font-weight:500}
+.brand b{font-size:18px;letter-spacing:-.04em}
 .mark{width:34px;height:34px;fill:var(--joy-pink)}
 nav{display:flex;gap:34px;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--joy-muted)}
 nav a:hover{color:var(--joy-text)}
 .nav-cta{justify-self:end;font-size:12px;text-transform:uppercase;letter-spacing:.1em;border-bottom:1px solid var(--joy-pink);padding-block:8px}
-
-.eyebrow{
-  font-size:11px!important;
-  letter-spacing:.18em;
-  color:var(--joy-muted)!important;
-  text-transform:uppercase;
-  font-family:&quot;IBM Plex Mono&quot;,ui-monospace,monospace;
-  font-weight:400;
-}
-.eyebrow span{
-  display:inline-block;width:34px;height:1px;background:var(--joy-pink);
-  vertical-align:middle;margin-right:13px;
-}
-
-.hero{
-  min-height:calc(100vh - 89px);
-  display:grid;
-  grid-template-columns:55fr 45fr;
-  position:relative;
-}
-.hero-copy{
-  padding:clamp(55px,8vw,144px) clamp(21px,6vw,89px);
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  z-index:2;
-}
-.hero h1,.statement h2,.section-intro h2,.access h2{
-  font-family:Fraunces,Georgia,&quot;Times New Roman&quot;,serif;
-  font-optical-sizing:auto;
-  font-weight:560;
-  letter-spacing:-.04em;
-  line-height:.95;
-}
-.hero h1{
-  font-size:clamp(47px,6.2vw,89px);
-  margin:34px 0;
-  max-width:14ch;
-}
-.joy-site em{
-  font-family:Fraunces,Georgia,serif;
-  font-style:italic;
-  font-weight:500;
-  color:var(--joy-pink);
-}
-.lede{
-  font-size:clamp(16px,1.35vw,20px);
-  line-height:1.65;
-  color:var(--joy-muted);
-  max-width:34ch;
-}
-.actions{display:flex;gap:13px;margin-top:34px;flex-wrap:wrap}
-.button{
-  min-height:55px;padding:0 21px;display:inline-flex;align-items:center;justify-content:center;gap:13px;
-  border-radius:var(--r-sm);font-size:12px;text-transform:uppercase;letter-spacing:.1em;
-  transition:transform var(--t-fast),background var(--t-standard),border-color var(--t-standard);
-}
-.button:hover{transform:translateY(-1px)}
+.hero{min-height:calc(100vh - 89px);display:grid;grid-template-columns:61.8fr 38.2fr;position:relative}
+.hero-copy{padding:clamp(55px,8vw,144px) clamp(21px,7vw,110px);display:flex;flex-direction:column;justify-content:center;z-index:2}
+.eyebrow{font-size:10px!important;letter-spacing:.2em;color:var(--joy-muted)!important;text-transform:uppercase}
+.eyebrow span{display:inline-block;width:34px;height:1px;background:var(--joy-pink);vertical-align:middle;margin-right:13px}
+.hero h1{font-size:clamp(55px,7.1vw,110px);line-height:.9;letter-spacing:-.065em;margin:34px 0;max-width:900px;font-weight:560}
+.joy-site em{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--joy-pink)}
+.lede{font-size:clamp(16px,1.45vw,21px);line-height:1.62;color:var(--joy-muted);max-width:610px}
+.actions{display:flex;gap:13px;margin-top:34px}
+.button{min-height:55px;padding:0 21px;display:inline-flex;align-items:center;justify-content:center;gap:21px;border-radius:var(--r-sm);font-size:12px;text-transform:uppercase;letter-spacing:.1em;transition:transform var(--t-fast),background var(--t-standard)}
+.button:hover{transform:translateY(-2px)}
 .primary{background:var(--joy-pink);color:var(--joy-void)!important}
 .ghost{border:1px solid var(--joy-line)}
-
-.hero-visual{
-  position:relative;
-  min-height:100%;
-  border-left:1px solid var(--joy-line);
-  background:
-    radial-gradient(circle at 50% 36%, oklch(28% .12 350 / .45), transparent 42%),
-    linear-gradient(165deg, var(--joy-surface), var(--joy-void));
-  display:flex;align-items:center;justify-content:center;
-  overflow:hidden;
-}
-.hero-svg{width:min(100%,520px);height:auto;padding:34px}
-.guide{stroke:var(--joy-line);stroke-width:1;opacity:.55}
-.guide.faint{opacity:.28}
-.flow-path{stroke:var(--joy-pink);stroke-width:1.25;opacity:.75}
-.flow-path.thick{stroke-width:1.75;opacity:.9}
-.flow-path.converge{stroke:var(--joy-violet);opacity:.7}
-.core-ring{fill:none;stroke:var(--joy-pink);stroke-width:1.5}
-.core-dot,.node-intent{fill:var(--joy-pink)}
-.node-branch{fill:var(--joy-cyan)}
-.node-outcome{fill:none;stroke:var(--joy-success);stroke-width:2}
-.svg-caption,.svg-label,.svg-kicker,.svg-caption.center{
-  fill:var(--joy-muted);
-  font-family:&quot;IBM Plex Mono&quot;,ui-monospace,monospace;
-  font-size:11px;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-}
-.svg-label{fill:var(--joy-text);font-size:14px;letter-spacing:.04em}
-.svg-kicker{fill:var(--joy-pink);font-size:12px;letter-spacing:.14em}
-.core-aura{animation:breathe 6.1s ease-in-out infinite}
-@keyframes breathe{50%{opacity:.72;transform:scale(1.03)}0%,100%{transform-origin:320px 260px}}
-@keyframes drawIn{from{stroke-dashoffset:420}to{stroke-dashoffset:0}}
-.animate-draw{stroke-dasharray:420;animation:drawIn 2.4s ease forwards}
-.delay-1{animation-delay:.2s}
-.delay-2{animation-delay:.4s}
-.delay-3{animation-delay:.7s}
-
-.statement{
-  padding:clamp(89px,12vw,233px) clamp(21px,8vw,144px);
-  background:var(--joy-canvas);
-  text-align:center;
-}
-.statement p{
-  color:var(--joy-muted);
-  font-size:13px;
-  text-transform:uppercase;
-  letter-spacing:.14em;
-  font-family:&quot;IBM Plex Mono&quot;,ui-monospace,monospace;
-}
-.statement h2,.section-intro h2,.access h2{
-  font-size:clamp(42px,5.5vw,89px);
-  margin:21px auto 0;
-  max-width:16ch;
-}
-
-.visual-section{
-  padding:clamp(89px,12vw,233px) clamp(21px,6vw,110px);
-  display:grid;
-  gap:89px;
-}
-.section-intro{max-width:720px}
-.section-intro p:last-of-type,.section-intro&gt;p:not(.eyebrow){
-  color:var(--joy-muted);
-  line-height:1.7;
-  max-width:42ch;
-  font-size:18px;
-  margin-top:21px;
-}
-
-.composition{
-  width:100%;
-  border-top:1px solid var(--joy-line);
-  border-bottom:1px solid var(--joy-line);
-  background:linear-gradient(180deg, var(--joy-canvas), var(--joy-void));
-  overflow:hidden;
-}
-.composition svg{display:block;width:100%;height:auto}
-.frame{fill:none;stroke:var(--joy-line);stroke-width:1}
-.chamber{stroke:var(--joy-line);stroke-width:1}
-.rule{stroke:var(--joy-line);stroke-width:1}
-.proof-block,.gate{
-  fill:oklch(15% .03 350);
-  stroke:var(--joy-line);
-  stroke-width:1;
-}
-.gate{stroke:var(--joy-success)}
-.evidence-node{fill:oklch(18% .04 350);stroke:var(--joy-success);stroke-width:1.5}
-.tick{fill:var(--joy-success);font-size:14px;font-family:&quot;IBM Plex Mono&quot;,monospace}
-.relation{stroke:var(--joy-line);stroke-dasharray:4 6;opacity:.7}
-
-.stage-list.quiet{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:34px;
-  padding-top:13px;
-}
-.stage-list article{display:grid;gap:13px}
-.stage-list article&gt;span{
-  font:11px &quot;IBM Plex Mono&quot;,ui-monospace,monospace;
-  color:var(--joy-pink);
-  letter-spacing:.12em;
-}
-.stage-list h3{font-size:21px;margin:0;font-weight:500}
-.stage-list p{color:var(--joy-muted);margin:0;line-height:1.55;font-size:15px}
-
-.architecture-section{background:var(--joy-canvas)}
-.architecture{
-  display:grid;
-  grid-template-columns:40px minmax(0,1fr) minmax(180px,280px);
-  gap:34px;
-  align-items:stretch;
-}
-.architecture-spine{width:40px;height:100%;min-height:560px}
-.spine{stroke:var(--joy-pink);stroke-width:1.5;opacity:.55}
-.architecture-list{list-style:none;margin:0;padding:0;display:grid;gap:21px}
-.architecture-list li{
-  display:grid;
-  grid-template-columns:55px 1fr;
-  gap:21px;
-  padding:21px 0;
-  border-top:1px solid var(--joy-line);
-}
-.architecture-list li.terminal{border-bottom:1px solid var(--joy-line)}
-.arch-index{
-  font:12px &quot;IBM Plex Mono&quot;,ui-monospace,monospace;
-  color:var(--joy-pink);
-  letter-spacing:.1em;
-  padding-top:4px;
-}
-.architecture-list h3{
-  margin:0 0 8px;
-  font-size:clamp(22px,2.4vw,34px);
-  font-family:Fraunces,Georgia,serif;
-  font-weight:500;
-  letter-spacing:-.03em;
-}
-.architecture-list p{margin:0;color:var(--joy-muted);line-height:1.55;max-width:42ch}
-.memory-halo{
-  align-self:center;
-  text-align:center;
-  color:var(--joy-muted);
-  font:11px &quot;IBM Plex Mono&quot;,ui-monospace,monospace;
-  letter-spacing:.1em;
-  text-transform:uppercase;
-  position:relative;
-  min-height:220px;
-  display:grid;
-  place-items:center;
-}
-.halo-ring{
-  position:absolute;
-  inset:10% 8%;
-  border:1px solid var(--joy-violet);
-  border-radius:50%;
-  opacity:.45;
-}
-.halo-ring:before{
-  content:&#x27;&#x27;;
-  position:absolute;
-  inset:18%;
-  border:1px dashed var(--joy-line);
-  border-radius:50%;
-}
-
-.proof-section{background:var(--joy-void)}
-.proof-points{
-  list-style:none;
-  padding:0;
-  margin:0;
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:21px;
-}
-.proof-points li{
-  border-top:1px solid var(--joy-line);
-  padding-top:21px;
-  font-size:14px;
-  color:var(--joy-muted);
-}
-.proof-points li:before{
-  content:&#x27;◇&#x27;;
-  color:var(--joy-pink);
-  margin-right:8px;
-}
-
-.mission-section{background:var(--joy-canvas)}
-.mission-journey{
-  display:grid;
-  grid-template-columns:38.2fr 61.8fr;
-  gap:55px;
-  align-items:start;
-}
-.journey-quote{
-  margin:0;
-  font-family:Fraunces,Georgia,serif;
-  font-size:clamp(28px,3.4vw,47px);
-  line-height:1.15;
-  letter-spacing:-.03em;
-  font-weight:500;
-  max-width:12ch;
-}
-.mission-journey ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.mission-journey li{
-  display:grid;
-  grid-template-columns:48px 1fr 24px;
-  gap:13px;
-  align-items:start;
-  padding:21px 0;
-  border-top:1px solid var(--joy-line);
-}
-.mission-journey li:last-child{border-bottom:1px solid var(--joy-line)}
-.mission-journey li&gt;span{
-  font:12px &quot;IBM Plex Mono&quot;,ui-monospace,monospace;
-  color:var(--joy-pink);
-  letter-spacing:.08em;
-}
-.mission-journey strong{
-  display:block;
-  font-size:18px;
-  font-weight:500;
-  margin-bottom:4px;
-}
-.mission-journey p{margin:0;color:var(--joy-muted);font-size:14px}
-.journey-arrow{color:var(--joy-line);font-style:normal;text-align:center}
-
-.developer-panel{
-  display:grid;
-  grid-template-columns:1fr 1.618fr;
-  border-top:1px solid var(--joy-line);
-  border-bottom:1px solid var(--joy-line);
-  overflow:hidden;
-}
-.developer-panel&gt;div,.developer-panel pre{padding:55px;margin:0}
-.developer-panel h3{
-  font-family:Fraunces,Georgia,serif;
-  font-size:clamp(28px,3vw,42px);
-  font-weight:500;
-  letter-spacing:-.03em;
-  margin:0 0 21px;
-  line-height:1.05;
-}
-.developer-panel a{color:var(--joy-pink);font-size:12px;text-transform:uppercase;letter-spacing:.1em}
-.developer-panel pre{
-  background:var(--joy-void);
-  font:13px/1.8 &quot;IBM Plex Mono&quot;,ui-monospace,monospace;
-  white-space:pre-wrap;
-}
-.developer-panel i{color:var(--joy-violet);font-style:normal}
-.developer-panel b{color:var(--joy-cyan);font-weight:500}
-.developer-panel strong{color:var(--joy-pink);font-weight:500}
+.hero-proof{display:flex;gap:21px;margin-top:55px;color:var(--joy-muted);font:9px ui-monospace,monospace;letter-spacing:.1em}
+.hero-proof span:before{content:'◆';color:var(--joy-pink);margin-right:8px}
+.mission-visual{background:radial-gradient(circle at 38.2% 61.8%,oklch(28% .1 350 / .55),transparent 42%),linear-gradient(150deg,var(--joy-surface),var(--joy-void));position:relative;border-left:1px solid var(--joy-line);min-width:0}
+.mission-visual svg{width:145%;position:absolute;left:-38.2%;top:50%;transform:translateY(-50%);z-index:1}
+.orbit{fill:none;stroke:var(--joy-pink);stroke-width:1;opacity:.85}
+.orbit.faint{stroke:var(--joy-violet);opacity:.35}
+.core,.nodes circle{fill:var(--joy-pink)}
+.pulse{animation:pulse 4.8s ease-in-out infinite;transform-origin:335px 391px;opacity:.7}
+@keyframes pulse{50%{transform:scale(1.1);opacity:.45}}
+.statement{padding:144px clamp(21px,8vw,144px);background:var(--joy-canvas);text-align:center}
+.statement p{color:var(--joy-muted);font-size:13px;text-transform:uppercase;letter-spacing:.12em}
+.statement h2,.section-head h2,.architecture h2,.proof h2,.integrations h2,.access h2{font-size:clamp(42px,6vw,89px);line-height:1;letter-spacing:-.055em;margin:21px 0;font-weight:500}
+.system{display:grid;grid-template-columns:38.2fr 61.8fr;padding:144px clamp(21px,7vw,110px);gap:89px}
+.section-head>p:last-child{color:var(--joy-muted);line-height:1.7;max-width:377px}
+.stage-list article{display:grid;grid-template-columns:55px 1fr auto;gap:21px;border-top:1px solid var(--joy-line);padding:21px 0;transition:padding var(--t-standard),border-color var(--t-standard)}
+.stage-list article:hover{padding-left:13px;border-color:var(--joy-pink)}
+.stage-list article>span{font:11px ui-monospace;color:var(--joy-pink)}
+.stage-list h3{font-size:21px;margin:0 0 8px}
+.stage-list p{color:var(--joy-muted);margin:0}
+.architecture{background:linear-gradient(160deg,var(--joy-surface),var(--joy-canvas));padding:144px clamp(21px,7vw,110px)}
+.architecture-copy{max-width:610px;margin-bottom:89px}
+.architecture-copy p:last-child{color:var(--joy-muted);line-height:1.7}
+.arch-flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.arch-flow li{position:relative;padding:34px 34px 34px 0;border-top:1px solid var(--joy-line)}
+.arch-flow small,.developer-panel small{color:var(--joy-pink);font:9px ui-monospace;letter-spacing:.12em}
+.arch-flow h3{font-size:34px;margin:21px 0 13px;letter-spacing:-.03em}
+.arch-flow p{color:var(--joy-muted);line-height:1.65;max-width:287px;margin:0}
+.arch-link{position:absolute;top:-1px;left:-34px;width:34px;height:1px;background:var(--joy-pink);opacity:.55}
+.arch-link:after{content:'';position:absolute;right:-3px;top:-3px;width:7px;height:7px;border-radius:50%;background:var(--joy-pink)}
+.proof{padding:144px clamp(21px,7vw,110px);display:grid;grid-template-columns:61.8fr 38.2fr;gap:89px}
+.proof-stage{min-width:0}
+.proof-top{display:flex;justify-content:space-between;align-items:center;gap:21px}
+.verified{font:10px ui-monospace;color:var(--joy-success)}
+.evidence-visual{margin-top:55px}
+.evidence-visual svg{width:100%;height:auto;display:block}
+.evidence-spine{fill:none;stroke:var(--joy-line);stroke-width:1}
+.evidence-nodes circle{fill:var(--joy-pink)}
+.evidence-check{fill:none;stroke:var(--joy-pink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.evidence-marks{list-style:none;margin:21px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:21px}
+.evidence-marks strong{display:block;font-size:28px;letter-spacing:-.03em;margin-bottom:5px}
+.evidence-marks span{font-size:11px;color:var(--joy-muted)}
+.audit{display:grid;grid-template-columns:55px 1fr auto;gap:13px;padding-top:34px;margin-top:34px;border-top:1px solid var(--joy-line);font-size:12px}
+.audit span{color:var(--joy-muted);font:10px ui-monospace}
+.audit i{color:var(--joy-success)}
+.proof-copy{align-self:center}
+.proof-copy h3{font-size:34px}
+.proof-copy>p{color:var(--joy-muted);line-height:1.7}
+.proof-copy ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:21px;font-size:12px}
+.proof-copy li:before{content:'◇';color:var(--joy-pink);margin-right:8px}
+.integrations{padding:144px clamp(21px,7vw,110px);background:var(--joy-canvas)}
+.mission-journey{list-style:none;margin:55px 0 89px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--joy-line)}
+.mission-journey li{padding:34px 21px 0 0;position:relative}
+.mission-journey li:not(:last-child):after{content:'';position:absolute;top:0;right:13px;width:calc(100% - 34px);height:1px;background:linear-gradient(90deg,var(--joy-pink),transparent);opacity:.4}
+.mission-journey span{font:11px ui-monospace;color:var(--joy-pink)}
+.mission-journey h3{font-size:21px;margin:13px 0 8px;letter-spacing:-.02em}
+.mission-journey p{color:var(--joy-muted);font-size:13px;line-height:1.55;margin:0;max-width:177px}
+.developer-panel{border-top:1px solid var(--joy-line);display:grid;grid-template-columns:1fr 1.618fr;overflow:hidden}
+.developer-panel>div,.developer-panel pre{padding:55px 55px 55px 0;margin:0}
+.developer-panel pre{padding-left:55px;border-left:1px solid var(--joy-line)}
+.developer-panel h3{font-size:34px}
+.developer-panel a{color:var(--joy-pink);font-size:12px}
+.developer-panel pre{background:transparent;font-size:13px;line-height:1.8;white-space:pre-wrap}
+.developer-panel i{color:var(--joy-violet)}
+.developer-panel b{color:var(--joy-cyan)}
+.developer-panel strong{color:var(--joy-pink)}
 .developer-panel q{color:var(--joy-success)}
-
-.access{
-  padding:clamp(89px,12vw,233px) clamp(21px,7vw,110px);
-  display:grid;
-  grid-template-columns:61.8fr 38.2fr;
-  gap:55px;
-  background:
-    radial-gradient(circle at 88% 62%, oklch(44% .22 350 / .28), transparent 28%),
-    var(--joy-surface);
-}
-.access&gt;div:last-child{align-self:end}
-.access&gt;div:last-child p{color:var(--joy-muted);line-height:1.65;font-size:17px}
-.access small{
-  display:block;margin-top:21px;color:var(--joy-muted);
-  font:11px &quot;IBM Plex Mono&quot;,ui-monospace,monospace;letter-spacing:.08em;
-}
-
-footer{
-  min-height:144px;
-  padding:55px clamp(21px,7vw,110px);
-  display:grid;
-  grid-template-columns:1fr 1fr 1fr;
-  align-items:center;
-  color:var(--joy-muted);
-  font-size:11px;
-  border-top:1px solid var(--joy-line);
-}
+.access{padding:144px clamp(21px,7vw,110px);display:grid;grid-template-columns:61.8fr 38.2fr;gap:55px;background:radial-gradient(circle at 85% 61.8%,oklch(44% .25 350/.28),transparent 30%),var(--joy-surface)}
+.access>div:last-child{align-self:end}
+.access>div:last-child p{color:var(--joy-muted);line-height:1.6}
+.access small{display:block;margin-top:21px;color:var(--joy-muted);font:9px ui-monospace}
+footer{height:144px;padding:0 clamp(21px,7vw,110px);display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;color:var(--joy-muted);font-size:11px}
 footer p{text-align:center}
-footer&gt;span{text-align:right;font:10px &quot;IBM Plex Mono&quot;,ui-monospace,monospace;letter-spacing:.08em}
-
-@media(prefers-reduced-motion:reduce){
-  *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
-  .animate-draw{stroke-dasharray:none}
+footer>span{text-align:right;font:9px ui-monospace}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+@media(max-width:980px){
+  .arch-flow,.mission-journey{grid-template-columns:1fr}
+  .arch-flow li{padding:34px 0}
+  .arch-link{display:none}
+  .mission-journey li:not(:last-child):after{display:none}
+  .mission-journey li{padding:21px 0;border-bottom:1px solid var(--joy-line)}
+  .evidence-marks{grid-template-columns:1fr 1fr}
 }
-
-@media(max-width:960px){
-  .hero{grid-template-columns:1fr}
-  .hero-visual{border-left:0;border-top:1px solid var(--joy-line);min-height:520px}
-  .stage-list.quiet{grid-template-columns:1fr 1fr}
-  .architecture{grid-template-columns:40px 1fr;gap:21px}
-  .memory-halo{display:none}
-  .proof-points{grid-template-columns:1fr 1fr}
-  .mission-journey{grid-template-columns:1fr;gap:34px}
-  .developer-panel{grid-template-columns:1fr}
-  .access{grid-template-columns:1fr}
-}
-
 @media(max-width:800px){
-  header{grid-template-columns:1fr auto}
+  header{grid-template-columns:1fr auto;height:89px}
   nav{display:none}
-  .hero-copy{padding-top:89px;padding-bottom:55px}
-  .hero h1{font-size:47px;max-width:none}
-  .visual-section{gap:55px;padding-block:89px}
-  .stage-list.quiet{grid-template-columns:1fr}
-  .proof-points{grid-template-columns:1fr}
-  .developer-panel&gt;div,.developer-panel pre{padding:34px}
-  footer{grid-template-columns:1fr;gap:21px;text-align:left}
-  footer p,footer&gt;span{text-align:left}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-copy{min-height:610px;padding-top:89px}
+  .mission-visual{height:480px;border-left:0;border-top:1px solid var(--joy-line)}
+  .hero h1{font-size:55px}
+  .hero-proof{flex-direction:column}
+  .system,.proof,.access{grid-template-columns:1fr;padding-block:89px;gap:55px}
+  .architecture{padding-block:89px}
+  .developer-panel{grid-template-columns:1fr}
+  .developer-panel>div,.developer-panel pre{padding:34px 0}
+  .developer-panel pre{padding-left:0;border-left:0;border-top:1px solid var(--joy-line);padding-top:34px}
+  .proof{display:flex;flex-direction:column-reverse}
+  .access h2{font-size:42px}
+  .statement{padding-block:89px}
+  footer{height:auto;padding-block:55px;grid-template-columns:1fr;gap:21px}
+  footer p,footer>span{text-align:left}
 }
-
 @media(max-width:480px){
   .actions{flex-direction:column}
-  .hero-visual{min-height:420px}
-  .journey-quote{max-width:none}
+  .hero h1{font-size:47px}
+  .mission-visual{height:377px}
+  .evidence-marks{grid-template-columns:1fr}
+  .proof-copy ul{grid-template-columns:1fr}
+  .developer-panel pre{font-size:11px;overflow:auto}
+  .stage-list article{grid-template-columns:34px 1fr}
+  .stage-list article>b{display:none}
+  .mission-journey p{max-width:none}
 }
-</style><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="#top" aria-label="Joyorgenie home"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2a15 15 0 1 0 15 15H20a3 3 0 1 1-3-3V2Z"></path><circle cx="17" cy="17" r="3"></circle></svg><b>joyorgenie</b></a><nav aria-label="Primary navigation"><a href="#system">System</a><a href="#proof">Trust</a><a href="#mission">Mission</a></nav><a class="nav-cta" href="#access">Request access <span aria-hidden="true">↗</span></a></header><main id="main"><section class="hero" id="top"><div class="hero-copy"><p class="eyebrow"><span></span> AN OUTCOME OPERATING ENVIRONMENT</p><h1>Bring us what you want to <em>make real.</em></h1><p class="lede">Joyorgenie turns direction into momentum—coordinating intelligence, tools and memory until ambitious intent becomes a verified outcome.</p><div class="actions"><a class="button primary" href="#access">Begin a mission <span aria-hidden="true">↗</span></a><a class="button ghost" href="#system">See how it moves</a></div></div><div class="hero-visual" role="img" aria-label="Human intent enters Joyorgenie, branches through coordinated intelligence, and converges into a verified outcome"><svg viewBox="0 0 640 720" class="hero-svg" aria-hidden="true"><defs><linearGradient id="intentBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="oklch(82% .22 350)" stop-opacity="0"></stop><stop offset="35%" stop-color="oklch(67% .29 350)" stop-opacity=".9"></stop><stop offset="100%" stop-color="oklch(67% .29 350)" stop-opacity=".2"></stop></linearGradient><radialGradient id="coreGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="oklch(78% .2 350)" stop-opacity=".55"></stop><stop offset="55%" stop-color="oklch(45% .18 350)" stop-opacity=".2"></stop><stop offset="100%" stop-color="oklch(20% .08 350)" stop-opacity="0"></stop></radialGradient><filter id="soft"><feGaussianBlur stdDeviation="1.2"></feGaussianBlur></filter></defs><line class="guide" x1="80" y1="40" x2="80" y2="680"></line><line class="guide" x1="560" y1="40" x2="560" y2="680"></line><line class="guide faint" x1="40" y1="180" x2="600" y2="180"></line><line class="guide faint" x1="40" y1="540" x2="600" y2="540"></line><g class="intent-signal"><circle cx="320" cy="72" r="7" class="node-intent"></circle><rect x="316" y="88" width="8" height="96" fill="url(#intentBeam)"></rect><text x="340" y="76" class="svg-caption">Intent</text></g><circle cx="320" cy="260" r="92" fill="url(#coreGlow)" class="core-aura"></circle><circle cx="320" cy="260" r="34" class="core-ring"></circle><circle cx="320" cy="260" r="10" class="core-dot"></circle><text x="320" y="318" text-anchor="middle" class="svg-caption center">Joyorgenie</text><path class="flow-path animate-draw" d="M320 294 C260 340 180 360 140 420" fill="none"></path><path class="flow-path animate-draw delay-1" d="M320 294 C320 360 320 390 320 450" fill="none"></path><path class="flow-path animate-draw delay-2" d="M320 294 C380 340 460 360 500 420" fill="none"></path><circle cx="140" cy="430" r="5" class="node-branch"></circle><circle cx="320" cy="460" r="5" class="node-branch"></circle><circle cx="500" cy="430" r="5" class="node-branch"></circle><text x="140" y="458" text-anchor="middle" class="svg-caption">Memory</text><text x="320" y="488" text-anchor="middle" class="svg-caption">Models</text><text x="500" y="458" text-anchor="middle" class="svg-caption">Tools</text><path class="flow-path converge animate-draw delay-3" d="M140 440 C180 520 260 560 320 580" fill="none"></path><path class="flow-path converge animate-draw delay-3" d="M320 470 C320 520 320 550 320 580" fill="none"></path><path class="flow-path converge animate-draw delay-3" d="M500 440 C460 520 380 560 320 580" fill="none"></path><circle cx="320" cy="600" r="14" class="node-outcome"></circle><circle cx="320" cy="600" r="5" class="core-dot"></circle><text x="320" y="640" text-anchor="middle" class="svg-caption center">Verified outcome</text></svg></div></section><section class="statement" aria-label="Core promise"><p>Not another place to ask questions.</p><h2>Give your ideas<br/><em>somewhere to go.</em></h2></section><section class="visual-section" id="system" aria-label="Intent becomes execution"><div class="section-intro"><p class="eyebrow"><span></span> FROM INTENT TO STRUCTURE</p><h2>One direction.<br/>A coordinated path.</h2><p>Joyorgenie holds the whole outcome while its system carries each necessary movement forward.</p></div><div class="composition intent-composition" role="img" aria-label="A human intent becoming a structured mission inside Joyorgenie"><svg viewBox="0 0 1100 520" aria-hidden="true"><defs><linearGradient id="missionFill" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="oklch(20% .04 350)"></stop><stop offset="100%" stop-color="oklch(28% .1 350)"></stop></linearGradient></defs><rect class="frame" x="24" y="24" width="1052" height="472" rx="2"></rect><text x="56" y="72" class="svg-kicker">Intent becomes execution</text><circle cx="140" cy="260" r="18" class="node-intent"></circle><text x="140" y="310" text-anchor="middle" class="svg-label">Human</text><text x="140" y="332" text-anchor="middle" class="svg-caption">Ambition</text><path class="flow-path thick" d="M168 260 H310" fill="none"></path><rect x="310" y="160" width="220" height="200" rx="2" fill="url(#missionFill)" class="chamber"></rect><text x="420" y="210" text-anchor="middle" class="svg-label">Mission</text><line x1="340" y1="240" x2="500" y2="240" class="rule"></line><text x="420" y="280" text-anchor="middle" class="svg-caption">Outcome defined</text><text x="420" y="304" text-anchor="middle" class="svg-caption">Constraints held</text><text x="420" y="328" text-anchor="middle" class="svg-caption">Memory attached</text><path class="flow-path thick" d="M530 260 H670" fill="none"></path><g class="lanes"><path d="M670 180 H860" class="flow-path" fill="none"></path><path d="M670 260 H860" class="flow-path" fill="none"></path><path d="M670 340 H860" class="flow-path" fill="none"></path><circle cx="870" cy="180" r="6" class="node-branch"></circle><circle cx="870" cy="260" r="6" class="node-branch"></circle><circle cx="870" cy="340" r="6" class="node-branch"></circle><text x="900" y="186" class="svg-caption">Plan</text><text x="900" y="266" class="svg-caption">Execute</text><text x="900" y="346" class="svg-caption">Observe</text></g><path class="flow-path thick converge" d="M890 180 C960 180 980 230 980 260" fill="none"></path><path class="flow-path thick converge" d="M890 260 H980" fill="none"></path><path class="flow-path thick converge" d="M890 340 C960 340 980 290 980 260" fill="none"></path><circle cx="1000" cy="260" r="12" class="node-outcome"></circle></svg></div><div class="stage-list quiet"><article><span>01</span><div><h3>Clarify</h3><p>Your direction becomes a mission with a defined outcome.</p></div></article><article><span>02</span><div><h3>Coordinate</h3><p>Specialized capabilities move together, not in fragments.</p></div></article><article><span>03</span><div><h3>Execute</h3><p>Work continues across tools with memory and purpose.</p></div></article><article><span>04</span><div><h3>Verify</h3><p>Evidence, decisions and results return to one clear view.</p></div></article></div></section><section class="visual-section architecture-section" aria-label="Product architecture"><div class="section-intro"><p class="eyebrow"><span></span> ONE OPERATING SYSTEM</p><h2>Intelligence,<br/><em>in formation.</em></h2><p>Every part knows its role. Every result returns to the mission.</p></div><div class="architecture" aria-label="Joyorgenie operating architecture"><svg class="architecture-spine" viewBox="0 0 40 640" aria-hidden="true"><line x1="20" y1="8" x2="20" y2="632" class="spine"></line><circle cx="20" cy="40" r="7" class="node-branch"></circle><circle cx="20" cy="128" r="5" class="node-branch"></circle><circle cx="20" cy="216" r="5" class="node-branch"></circle><circle cx="20" cy="304" r="5" class="node-branch"></circle><circle cx="20" cy="392" r="5" class="node-branch"></circle><circle cx="20" cy="480" r="5" class="node-branch"></circle><circle cx="20" cy="568" r="7" class="node-outcome"></circle></svg><ol class="architecture-list"><li><span class="arch-index">01</span><div><h3>Human</h3><p>Direction arrives as conversation, approval, and goal.</p></div></li><li><span class="arch-index">02</span><div><h3>JoyClaw</h3><p>Interaction surface. Receives intent and returns outcomes.</p></div></li><li><span class="arch-index">03</span><div><h3>JoyCLI</h3><p>Mission layer. Interprets, plans, and governs execution.</p></div></li><li><span class="arch-index">04</span><div><h3>JoyMesh</h3><p>Routing network. Selects harnesses, models, and tools.</p></div></li><li><span class="arch-index">05</span><div><h3>Models / Harnesses / Tools</h3><p>Work happens at the edges of the system.</p></div></li><li><span class="arch-index">06</span><div><h3>JoyMemory</h3><p>Context and lessons surround every step of the mission.</p></div></li><li class="terminal"><span class="arch-index">07</span><div><h3>Evidence &amp; Verification</h3><p>Completion only when proof meets the outcome.</p></div></li></ol><aside class="memory-halo" aria-hidden="true"><div class="halo-ring"></div><span>JoyMemory holds the thread</span></aside></div></section><section class="visual-section proof-section" id="proof"><div class="section-intro"><p class="eyebrow"><span></span> TRUST AS A RECORD</p><h2>Trust is not a feeling.<br/><em>It is a record.</em></h2><p>Decisions, context and evidence remain attached to the work. Pause, inspect or redirect at any point.</p></div><div class="composition evidence-composition" role="img" aria-label="Mission execution producing evidence that converges into verified completion"><svg viewBox="0 0 1100 560" aria-hidden="true"><text x="56" y="64" class="svg-kicker">Evidence and verification</text><rect x="56" y="120" width="160" height="72" class="proof-block"></rect><text x="136" y="162" text-anchor="middle" class="svg-label">Mission</text><path class="flow-path thick" d="M216 156 H300" fill="none"></path><g><path class="flow-path" d="M300 120 H420" fill="none"></path><path class="flow-path" d="M300 156 H420" fill="none"></path><path class="flow-path" d="M300 192 H420" fill="none"></path><circle cx="430" cy="120" r="5" class="node-branch"></circle><circle cx="430" cy="156" r="5" class="node-branch"></circle><circle cx="430" cy="192" r="5" class="node-branch"></circle><text x="450" y="124" class="svg-caption">Trace A</text><text x="450" y="160" class="svg-caption">Trace B</text><text x="450" y="196" class="svg-caption">Trace C</text></g><path class="flow-path" d="M520 120 H620" fill="none"></path><path class="flow-path" d="M520 156 H620" fill="none"></path><path class="flow-path" d="M520 192 H620" fill="none"></path><path class="flow-path" d="M520 260 H620" fill="none"></path><circle cx="640" cy="120" r="18" class="evidence-node"></circle><circle cx="640" cy="200" r="18" class="evidence-node"></circle><circle cx="640" cy="280" r="18" class="evidence-node"></circle><text x="640" y="126" text-anchor="middle" class="tick">✓</text><text x="640" y="206" text-anchor="middle" class="tick">✓</text><text x="640" y="286" text-anchor="middle" class="tick">✓</text><text x="680" y="126" class="svg-caption">Source checked</text><text x="680" y="206" class="svg-caption">Artifact retained</text><text x="680" y="286" class="svg-caption">Constraint held</text><path class="flow-path thick converge" d="M670 120 C760 120 780 300 820 340" fill="none"></path><path class="flow-path thick converge" d="M670 200 C740 220 780 300 820 340" fill="none"></path><path class="flow-path thick converge" d="M670 280 C720 300 780 330 820 340" fill="none"></path><rect x="820" y="300" width="200" height="88" class="gate"></rect><text x="920" y="340" text-anchor="middle" class="svg-label">Verification gate</text><text x="920" y="366" text-anchor="middle" class="svg-caption">Trusted completion</text><path class="relation" d="M136 192 C136 400 640 420 640 298" fill="none"></path><text x="56" y="500" class="svg-caption">Completion is earned by proof — not by a generated answer.</text></svg></div><ul class="proof-points"><li>Permissioned tool access</li><li>Durable mission memory</li><li>Human checkpoints</li><li>Auditable execution</li></ul></section><section class="visual-section mission-section" id="mission"><div class="section-intro"><p class="eyebrow"><span></span> A CONCRETE MISSION</p><h2>One mission.<br/>Every necessary surface.</h2><p>Not a logo cloud — a journey from intent to a verified public result.</p></div><div class="mission-journey" aria-label="Example mission journey"><p class="journey-quote">“Prepare and deploy the Joyorgenie website.”</p><ol><li><span>01</span><div><strong>JoyClaw</strong><p>Receives the intent</p></div><i aria-hidden="true" class="journey-arrow">↓</i></li><li><span>02</span><div><strong>JoyCLI</strong><p>Creates the mission</p></div><i aria-hidden="true" class="journey-arrow">↓</i></li><li><span>03</span><div><strong>JoyMesh</strong><p>Selects harnesses</p></div><i aria-hidden="true" class="journey-arrow">↓</i></li><li><span>04</span><div><strong>GitHub</strong><p>Receives the code</p></div><i aria-hidden="true" class="journey-arrow">↓</i></li><li><span>05</span><div><strong>Evidence</strong><p>Deployment captured</p></div><i aria-hidden="true" class="journey-arrow">↓</i></li><li><span>06</span><div><strong>Verified</strong><p>Public URL confirmed</p></div></li></ol></div><div class="developer-panel"><div><h3>Compose capabilities.<br/>Keep the outcome whole.</h3><a href="#access">Explore the developer preview <span aria-hidden="true">↗</span></a></div><pre aria-label="Example Joyorgenie mission code"><code><i>const</i> mission = <b>await</b> joy.<strong>create</strong>({
+</style><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="#top" aria-label="Joyorgenie home"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2a15 15 0 1 0 15 15H20a3 3 0 1 1-3-3V2Z"></path><circle cx="17" cy="17" r="3"></circle></svg><b>joyorgenie</b></a><nav aria-label="Primary navigation"><a href="#system">System</a><a href="#proof">Trust</a><a href="#developers">Developers</a></nav><a class="nav-cta" href="#access">Request access <span aria-hidden="true">↗</span></a></header><main id="main"><section class="hero" id="top"><div class="hero-copy"><p class="eyebrow"><span></span> AN OUTCOME OPERATING ENVIRONMENT</p><h1>Bring us what you want to <em>make real.</em></h1><p class="lede">Joyorgenie turns direction into momentum—coordinating intelligence, tools and memory until ambitious intent becomes a verified outcome.</p><div class="actions"><a class="button primary" href="#access">Begin a mission <span aria-hidden="true">↗</span></a><a class="button ghost" href="#system">See how it moves</a></div><div class="hero-proof"><span>LONG-RUNNING MISSIONS</span><span>HUMAN CONTROL</span><span>VERIFIABLE RESULTS</span></div></div><div class="mission-visual" aria-label="Mission execution map: intent progressing through coordinated agents to a verified outcome" role="img"><svg viewBox="0 0 610 610" aria-hidden="true"><defs><radialGradient id="flare"><stop stop-color="oklch(82% .22 350)"></stop><stop offset="1" stop-color="oklch(67% .29 350 / 0)"></stop></radialGradient></defs><path class="orbit faint" d="M75 377C33 190 177 47 350 67c162 19 245 182 173 322-63 123-219 170-331 91-90-63-104-192-42-270 46-58 139-71 199-29 45 32 57 95 30 141"></path><path class="orbit" d="M46 233C121 45 359 8 497 151c114 118 82 315-57 392-112 62-256 15-312-89-45-84-10-190 68-231 62-32 139-7 170 50 23 43 7 96-31 118"></path><circle class="pulse" cx="335" cy="391" r="88" fill="url(#flare)"></circle><circle class="core" cx="335" cy="391" r="8"></circle><g class="nodes"><circle cx="92" cy="215" r="5"></circle><circle cx="196" cy="93" r="5"></circle><circle cx="497" cy="151" r="5"></circle><circle cx="523" cy="389" r="5"></circle><circle cx="128" cy="454" r="5"></circle></g></svg></div></section><section class="statement" aria-label="Core promise"><p>Not another place to ask questions.</p><h2>Give your ideas<br/><em>somewhere to go.</em></h2></section><section class="system" id="system"><div class="section-head"><p class="eyebrow">THE MISSION ARC / FIBONACCI 01—05</p><h2>One direction.<br/>A coordinated path.</h2><p>Joyorgenie holds the whole outcome while its system carries each necessary movement forward.</p></div><div class="stage-list"><article><span>01</span><div><h3>Clarify</h3><p>Your direction becomes a mission with a defined outcome.</p></div><b aria-hidden="true">→</b></article><article><span>02</span><div><h3>Coordinate</h3><p>Specialized capabilities move together, not in fragments.</p></div><b aria-hidden="true">→</b></article><article><span>03</span><div><h3>Execute</h3><p>Work continues across tools with memory and purpose.</p></div><b aria-hidden="true">→</b></article><article><span>05</span><div><h3>Verify</h3><p>Evidence, decisions and results return to one clear view.</p></div><b aria-hidden="true">→</b></article></div></section><section class="architecture" aria-label="Joyorgenie product system"><div class="architecture-copy"><p class="eyebrow">ONE SYSTEM / THREE FORCES</p><h2>Intelligence,<br/><em>in formation.</em></h2><p>Every part knows its role. Every result returns to the mission.</p></div><ol class="arch-flow"><li><small>01 / ORCHESTRATION</small><h3>JoyClaw</h3><p>Secure execution that reaches into real tools and carries work across boundaries.</p></li><li><span class="arch-link" aria-hidden="true"></span><small>02 / DIRECTION</small><h3>JoyCLI</h3><p>Direct developer control for defining, inspecting and extending missions.</p></li><li><span class="arch-link" aria-hidden="true"></span><small>03 / COORDINATION</small><h3>JoyMesh</h3><p>Distributed capabilities moving as one continuous system.</p></li></ol></section><section class="proof" id="proof"><div class="proof-stage"><div class="proof-top"><p class="eyebrow">MISSION EVIDENCE / LIVE</p><span class="verified">● VERIFIED</span></div><h2>Trust is not a feeling.<br/><em>It is a record.</em></h2><div class="evidence-visual" role="img" aria-label="Verified mission evidence: twenty-one actions traced, eight sources checked, one human approval, sealed as a complete record"><svg viewBox="0 0 610 377" aria-hidden="true"><defs><linearGradient id="seal-glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="oklch(67% .29 350 / .35)"></stop><stop offset="1" stop-color="oklch(67% .29 350 / 0)"></stop></linearGradient></defs><path class="evidence-spine" d="M55 188 H555"></path><g class="evidence-nodes"><circle cx="89" cy="188" r="7"></circle><circle cx="233" cy="188" r="7"></circle><circle cx="377" cy="188" r="7"></circle><circle cx="521" cy="188" r="11"></circle></g><circle class="evidence-seal" cx="521" cy="188" r="34" fill="url(#seal-glow)"></circle><path class="evidence-check" d="M508 188 l8 8 18-18"></path></svg><ol class="evidence-marks"><li><strong>21</strong><span>actions traced</span></li><li><strong>8</strong><span>sources checked</span></li><li><strong>1</strong><span>human approval</span></li><li><strong>✓</strong><span>outcome sealed</span></li></ol><div class="audit"><span>09:41</span><b>Evidence package assembled</b><i>✓</i><span>09:43</span><b>Outcome constraints verified</b><i>✓</i><span>09:44</span><b>Mission complete</b><i>✓</i></div></div></div><div class="proof-copy"><p class="eyebrow">MEMORY + CONTROL</p><h3>The thread never disappears.</h3><p>Decisions, context and evidence remain attached to the work. Pause, inspect or redirect at any point.</p><ul><li>Permissioned tool access</li><li>Durable mission memory</li><li>Human checkpoints</li><li>Auditable execution</li></ul></div></section><section class="integrations" id="developers"><p class="eyebrow">WORKS WHERE WORK HAPPENS</p><h2>One mission.<br/>Every necessary surface.</h2><ol class="mission-journey" aria-label="Mission journey across work surfaces"><li><span>01</span><h3>Intent</h3><p>Direction enters once and stays whole.</p></li><li><span>02</span><h3>Reach</h3><p>Work moves through GitHub, Slack, Linear, Notion, Google, Postgres.</p></li><li><span>03</span><h3>Carry</h3><p>Memory and permissions travel with every step.</p></li><li><span>04</span><h3>Return</h3><p>Evidence and decisions come back to one view.</p></li><li><span>05</span><h3>Verify</h3><p>The outcome is sealed—or redirected.</p></li></ol><div class="developer-panel"><div><small>DEVELOPER ACCESS / 05</small><h3>Compose capabilities.<br/>Keep the outcome whole.</h3><a href="#access">Explore the developer preview <span aria-hidden="true">↗</span></a></div><pre aria-label="Example Joyorgenie mission code"><code><i>const</i> mission = <b>await</b> joy.<strong>create</strong>({
   intent: <q>&#x27;Launch the verified release&#x27;</q>,
   controls: [&#x27;review&#x27;, &#x27;evidence&#x27;],
   memory: <q>&#x27;continuous&#x27;</q>
-});</code></pre></div></section><section class="access" id="access"><div><p class="eyebrow"><span></span> EARLY ACCESS</p><h2>Build beyond the limits<br/>of your attention.</h2></div><div><p>Join the first group shaping an environment where larger ideas can move.</p><a class="button primary" href="mailto:access@joyorgenie.com">Request early access <span aria-hidden="true">↗</span></a><small>FOUNDING ACCESS · SECURITY REVIEW INCLUDED</small></div></section></main><footer><a class="brand" href="#top"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2a15 15 0 1 0 15 15H20a3 3 0 1 1-3-3V2Z"></path><circle cx="17" cy="17" r="3"></circle></svg><b>joyorgenie</b></a><p>Intention, amplified by intelligence.</p><span>© 2026 JOYORGENIE</span></footer></div></body>
+});</code></pre></div></section><section class="access" id="access"><div><p class="eyebrow">EARLY ACCESS / LIMITED COHORT</p><h2>Build beyond the limits<br/>of your attention.</h2></div><div><p>Join the first group shaping an environment where larger ideas can move.</p><a class="button primary" href="mailto:access@joyorgenie.com">Request early access <span aria-hidden="true">↗</span></a><small>FOUNDING ACCESS · SECURITY REVIEW INCLUDED</small></div></section></main><footer><a class="brand" href="#top"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2a15 15 0 1 0 15 15H20a3 3 0 1 1-3-3V2Z"></path><circle cx="17" cy="17" r="3"></circle></svg><b>joyorgenie</b></a><p>Intention, amplified by intelligence.</p><span>© 2026 JOYORGENIE</span></footer></div></body>
 </html>
